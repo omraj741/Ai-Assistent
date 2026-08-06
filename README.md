@@ -1,29 +1,191 @@
-# Welcome to your Lovable project
+# 🤖 AI Personal Assistant
 
-This project was built with [Lovable](https://lovable.dev).
+A futuristic AI-powered personal assistant built with modern web technologies and AI automation.
 
-## Build with Lovable
+The AI Personal Assistant provides an intelligent conversational interface capable of routing user requests to specialized AI agents for productivity, communication, scheduling, and information retrieval.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+---
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## ✨ Features
 
-## Development
+- 💬 Natural language conversation
+- 🧠 AI Agent orchestration
+- 📅 Calendar Assistant
+- 📧 Email Assistant
+- ✍️ Content Creation Assistant
+- 📇 Contact Management
+- 🌐 Real-time Google Search integration
+- 📝 Conversation Memory
+- ⚡ Fast and responsive interface
+- 🎨 Modern futuristic UI
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+---
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+# 🏗️ Architecture
+
+```text
+                User
+                  │
+                  ▼
+       AI Personal Assistant
+                  │
+                  ▼
+            AI Router Agent
+        ┌─────────┼─────────┐
+        │         │         │
+        ▼         ▼         ▼
+ Calendar     Email      Content
+ Assistant   Assistant   Assistant
+        │
+        ▼
+ Google Search API
+```
+
+---
+
+# 🛠️ Tech Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- TanStack Router
+
+### AI & Automation
+
+- n8n
+- NVIDIA Nemotron
+- Google Search API
+- AI Agent Routing
+- Memory Node
+
+### Backend
+
+- Webhooks
+- REST APIs
+- JSON
+
+---
+
+# 📂 Project Structure
+
+```text
+project/
+│
+├── src/
+│   ├── components/
+│   ├── routes/
+│   ├── hooks/
+│   ├── lib/
+│   └── assets/
+│
+├── public/
+├── n8n/
+├── package.json
+└── README.md
+```
+
+---
+
+# 🚀 Getting Started
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/your-repository.git
+
+cd your-repository
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Start Development Server
+
+```bash
 npm run dev
 ```
 
-## Built with
+Open:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```
+http://localhost:3000
+```
+
+---
+
+# ⚙️ Environment Variables
+
+Create a `.env` file.
+
+```env
+VITE_N8N_WEBHOOK_URL=your_webhook_url
+VITE_SEARCH_API_KEY=your_search_api_key
+VITE_GOOGLE_API_KEY=your_google_api_key
+```
+
+---
+
+# 🤖 AI Workflow
+
+The AI Router automatically analyzes the user's request and forwards it to the appropriate specialized assistant.
+
+### Available AI Assistants
+
+- 📅 Calendar Assistant
+- 📧 Email Assistant
+- ✍️ Content Creation Assistant
+- 📇 Contact Assistant
+- 🔍 Google Search Assistant
+
+---
+
+# 📸 Screenshots
+
+## Home Interface
+
+_Add a screenshot of the application here._
+
+## AI Workflow
+
+_Add a screenshot of your n8n workflow here._
+
+---
+
+# 🌟 Future Enhancements
+
+- 🎙️ Voice Interaction
+- 🔊 Text-to-Speech
+- 🎤 Speech Recognition
+- 📱 Mobile Application
+- 🧠 Long-Term Memory
+- 🖥️ Desktop Automation
+- 📂 File Management
+- 🏠 Smart Home Integration
+- 🤖 Multi-Agent Collaboration
+
+---
+
+# 👨‍💻 Author
+
+**Om Raj**
+
+- GitHub: https://github.com/omraj741
+- LinkedIn: https://www.linkedin.com/in/om-raj-01b63b227/
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
