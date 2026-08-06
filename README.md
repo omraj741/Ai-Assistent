@@ -145,10 +145,6 @@ The AI Router automatically analyzes the user's request and forwards it to the a
 
 ---
 
-# 📸 Screenshots
-
-## Home Interface
-
 # 🤖 AI Personal Assistant
 
 A futuristic AI-powered personal assistant built with modern web technologies and AI automation.
